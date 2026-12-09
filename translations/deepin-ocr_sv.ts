@@ -52,7 +52,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="272"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation>Ångra (Ctrl+Z)</translation>
+        <translation>Identifierar text…</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="283"/>
@@ -63,7 +63,7 @@
         <location filename="../src/mainwidget.cpp" line="372"/>
         <location filename="../src/mainwidget.cpp" line="413"/>
         <source>Recognizing</source>
-        <translation>Känner igen</translation>
+        <translation>Identifierar text…</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="659"/>
