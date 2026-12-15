@@ -52,7 +52,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="272"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation>Identifierar text…</translation>
+        <translation>Ångra (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="283"/>
