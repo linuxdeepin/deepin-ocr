@@ -11,22 +11,22 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>Reconhecer idioma</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinês simplificado</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>Inglês</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinês tradicional</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
@@ -41,12 +41,12 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desfazer (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Refazer (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>

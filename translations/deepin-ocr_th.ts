@@ -6,58 +6,58 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="129"/>
         <source>No text recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่พบข้อความ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>รู้จำภาษา</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>ภาษาจีนตัวย่อ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>ภาษาอังกฤษ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>ภาษาจีนตัวเต็ม</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
         <source>Copy text</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอกข้อความ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="226"/>
         <source>Save as TXT</source>
-        <translation type="unfinished"></translation>
+        <translation>บันทึกเป็น TXT</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>เลิกทำ (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>ทำซ้ำ (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>
         <location filename="../src/mainwidget.cpp" line="385"/>
         <source>Recognizing</source>
-        <translation type="unfinished"></translation>
+        <translation>กำลังรู้จำ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="614"/>
         <source>Copied</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอกแล้ว</translation>
     </message>
 </context>
 <context>
@@ -65,7 +65,7 @@
     <message>
         <location filename="../src/main.cpp" line="41"/>
         <source>OCR Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>เครื่องมือ OCR</translation>
     </message>
 </context>
 <context>
@@ -73,22 +73,22 @@
     <message>
         <location filename="../src/resulttextview.cpp" line="26"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="28"/>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>ตัด</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="31"/>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>เลือกทั้งหมด</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="33"/>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>วาง</translation>
     </message>
 </context>
 <context>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="333"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation type="unfinished"></translation>
+        <translation>เคล็ดลับ: ภาพยิ่งคมชัด ข้อความยิ่งแม่นยำ</translation>
     </message>
 </context>
 </TS>

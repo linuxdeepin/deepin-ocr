@@ -6,58 +6,58 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="129"/>
         <source>No text recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen tekst gjenkjent</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>Gjenkjenn språk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Forenklet kinesisk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>Engelsk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Tradisjonell kinesisk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
         <source>Copy text</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier tekst</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="226"/>
         <source>Save as TXT</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre som TXT</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Angre (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gjør om (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>
         <location filename="../src/mainwidget.cpp" line="385"/>
         <source>Recognizing</source>
-        <translation type="unfinished"></translation>
+        <translation>Gjenkjenner</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="614"/>
         <source>Copied</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiert</translation>
     </message>
 </context>
 <context>
@@ -65,7 +65,7 @@
     <message>
         <location filename="../src/main.cpp" line="41"/>
         <source>OCR Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>OCR-verktøy</translation>
     </message>
 </context>
 <context>
@@ -73,22 +73,22 @@
     <message>
         <location filename="../src/resulttextview.cpp" line="26"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="28"/>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>Klipp ut</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="31"/>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>Merk alt</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="33"/>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Lim inn</translation>
     </message>
 </context>
 <context>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="333"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation type="unfinished"></translation>
+        <translation>Tips: Jo klarere bildet er, desto mer nøyaktig er teksten</translation>
     </message>
 </context>
 </TS>

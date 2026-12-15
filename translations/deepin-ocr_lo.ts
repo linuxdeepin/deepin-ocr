@@ -6,58 +6,58 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="129"/>
         <source>No text recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>ບໍ່ພົບຂໍ້ຄວາມ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>ຮັບຮູ້ພາສາ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>ຈີນງ່າຍ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>ອັງກິດ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>ຈີນພື້ນເມືອງ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
         <source>Copy text</source>
-        <translation type="unfinished"></translation>
+        <translation>ຄັດລອກຂໍ້ຄວາມ</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="226"/>
         <source>Save as TXT</source>
-        <translation type="unfinished"></translation>
+        <translation>ບັນທຶກເປັນ TXT</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>ຍົກເລີກ (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>ເຮັດຄືນ (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>
         <location filename="../src/mainwidget.cpp" line="385"/>
         <source>Recognizing</source>
-        <translation type="unfinished"></translation>
+        <translation>ກຳລັງຮັບຮູ້</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="614"/>
         <source>Copied</source>
-        <translation type="unfinished"></translation>
+        <translation>ຄັດລອກແລ້ວ</translation>
     </message>
 </context>
 <context>
@@ -65,7 +65,7 @@
     <message>
         <location filename="../src/main.cpp" line="41"/>
         <source>OCR Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>ເຄື່ອງມື OCR</translation>
     </message>
 </context>
 <context>
@@ -73,22 +73,22 @@
     <message>
         <location filename="../src/resulttextview.cpp" line="26"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>ຄັດລອກ</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="28"/>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>ຕັດ</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="31"/>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>ເລືອກທັງໝົດ</translation>
     </message>
     <message>
         <location filename="../src/resulttextview.cpp" line="33"/>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>ວາງ</translation>
     </message>
 </context>
 <context>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="333"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation type="unfinished"></translation>
+        <translation>ຄຳແນະນຳ: ຮູບພາບຊັດເຈນຫຼາຍປານໃດ ຂໍ້ຄວາມກໍ່ຍິ່ງຖືກຕ້ອງ</translation>
     </message>
 </context>
 </TS>
