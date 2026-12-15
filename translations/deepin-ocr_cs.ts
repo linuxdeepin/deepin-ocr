@@ -11,22 +11,22 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozpoznat jazyk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Zjednodušená čínština</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>Angličtina</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Tradiční čínština</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
@@ -41,12 +41,12 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zpět (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Znovu (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>

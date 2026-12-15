@@ -6,27 +6,27 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="129"/>
         <source>No text recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst nije prepoznat</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="181"/>
         <source>Recognize language</source>
-        <translation type="unfinished"></translation>
+        <translation>Prepoznaj jezik</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Simplified Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Pojednostavljeni kineski</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>English</source>
-        <translation type="unfinished"></translation>
+        <translation>Engleski</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="184"/>
         <source>Traditional Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Tradicionalni kineski</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="220"/>
@@ -41,12 +41,12 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="252"/>
         <source>Undo (Ctrl+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Poništi (Ctrl+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="263"/>
         <source>Redo (Ctrl+Shift+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovi (Ctrl+Shift+Z)</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="344"/>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="333"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation type="unfinished"></translation>
+        <translation>Savjet: Što je slika jasnija, to je tekst točniji</translation>
     </message>
 </context>
 </TS>
