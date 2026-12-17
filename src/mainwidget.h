@@ -17,6 +17,8 @@
 #include <QMutex>
 #include <DToolButton>
 
+#include <atomic>
+
 #include "resulttextview.h"
 
 #include "textloadwidget.h"
@@ -113,7 +115,7 @@ private:
 
     QWidget *m_emptyWidget;
 
-    int m_isEndThread = 1;
+    std::atomic_bool m_isEndThread{true};
     QSettings *ocrSetting;
     std::atomic_bool m_needReRunRec = false;
 
