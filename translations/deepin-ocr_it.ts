@@ -65,7 +65,7 @@
     <message>
         <location filename="../src/main.cpp" line="41"/>
         <source>OCR Tool</source>
-        <translation>Riconoscimento Visivo dei Caratteri -Optical Character Recognition-</translation>
+        <translation>Strumento OCR</translation>
     </message>
 </context>
 <context>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="333"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation>Più nitida è l&apos;immagine, migliore sarà la sua traduzione.</translation>
+        <translation>Suggerimento: più l'immagine è nitida, più accurato sarà il testo riconosciuto.</translation>
     </message>
 </context>
 </TS>
