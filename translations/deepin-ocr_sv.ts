@@ -17,7 +17,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="132"/>
         <source>No text recognized</source>
-        <translation>Ingen text kunde identifieras</translation>
+        <translation>Ingen text kändes igen</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="196"/>
@@ -63,7 +63,7 @@
         <location filename="../src/mainwidget.cpp" line="372"/>
         <location filename="../src/mainwidget.cpp" line="413"/>
         <source>Recognizing</source>
-        <translation>Identifierar text…</translation>
+        <translation>Känner igen text …</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="659"/>
@@ -107,7 +107,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="361"/>
         <source>Tips: The clearer the image is, the more accurate the text is</source>
-        <translation>Tips: Ju tydligare bilden är, desto träffsäkrare blir textigenkänningen.</translation>
+        <translation>Tips: Ju tydligare bilden är, desto bättre blir textigenkänningen.</translation>
     </message>
 </context>
 </TS>
