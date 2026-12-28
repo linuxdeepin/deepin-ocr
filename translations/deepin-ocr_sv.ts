@@ -22,7 +22,7 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="196"/>
         <source>Recognize language</source>
-        <translation>Identifiera språk</translation>
+        <translation>Känna igen språk</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="199"/>
