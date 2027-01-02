@@ -17,12 +17,12 @@
     <message>
         <location filename="../src/mainwidget.cpp" line="132"/>
         <source>No text recognized</source>
-        <translation>Ingen text kändes igen</translation>
+        <translation>Ingen text identifierades</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="196"/>
         <source>Recognize language</source>
-        <translation>Identifiera språk</translation>
+        <translation>Identifiera språket</translation>
     </message>
     <message>
         <location filename="../src/mainwidget.cpp" line="199"/>
